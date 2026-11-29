@@ -518,8 +518,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:18:01.070Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:07:05.472Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/raked-gable-upvc-fixed-windows.webp",
+    "featuredImageAlt": "Raked uPVC fixed windows following the line of a cathedral ceiling"
   },
   {
     "id": "pg-31",
