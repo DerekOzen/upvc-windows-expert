@@ -315,7 +315,7 @@
   },
   {
     "id": "pg-20",
-    "path": "/noise-reduction-windows-2",
+    "path": "/noise-reduction-windows",
     "type": "page",
     "title": "Noise Reduction Windows NSW | Acoustic uPVC Glazing",
     "seoTitle": "Noise Reduction Windows NSW | Acoustic uPVC Glazing",
@@ -323,11 +323,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T00:54:07.505Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:54:07.505Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T00:57:15.079Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-21",
