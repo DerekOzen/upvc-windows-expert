@@ -735,8 +735,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:17:42.433Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:08:28.030Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/white-upvc-tilt-turn-window-street-facing.webp",
+    "featuredImageAlt": "White uPVC tilt and turn window over a fixed pane facing the street"
   },
   {
     "id": "pg-43",
