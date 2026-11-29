@@ -598,7 +598,7 @@
   {
     "id": "pg-38",
     "path": "/areas-we-serve",
-    "type": "page",
+    "type": "location",
     "title": "Areas We Serve | uPVC Windows & Doors NSW and ACT",
     "seoTitle": "Areas We Serve | uPVC Windows & Doors NSW and ACT",
     "seoDescription": "uPVC windows and doors supplied and installed across Sydney, regional NSW and Canberra. Find your area and the glazing that suits its climate.",
@@ -608,13 +608,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-39",
     "path": "/nsw/upvc-windows-and-doors-camden",
-    "type": "page",
+    "type": "location",
     "title": "uPVC Windows Camden | New Build & Renovation Double Glazing",
     "seoTitle": "uPVC Windows Camden | New Build & Renovation Double Glazing",
     "seoDescription": "Double glazed uPVC windows and doors for Camden new builds, knockdown rebuilds and renovations. Whole house schedules, staged delivery, close to Wetherill Park.",
@@ -624,13 +624,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-40",
     "path": "/act/upvc-windows-and-doors-canberra",
-    "type": "page",
+    "type": "location",
     "title": "Double Glazing Canberra | uPVC Double & Triple Glazed",
     "seoTitle": "Double Glazing Canberra | uPVC Double & Triple Glazed",
     "seoDescription": "Double glazing for Canberra's frosty winters: uPVC windows and doors with Low-E, argon and triple glazing, made to measure and installed across the ACT.",
@@ -640,13 +640,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-41",
     "path": "/nsw/upvc-windows-and-doors-hawkesbury",
-    "type": "page",
+    "type": "location",
     "title": "uPVC Windows Hawkesbury | Double Glazed & BAL Rated",
     "seoTitle": "uPVC Windows Hawkesbury | Double Glazed & BAL Rated",
     "seoDescription": "uPVC windows and doors for Hawkesbury homes and acreage: double glazing for hot summers and frosty valley nights, BAL rated systems for bushfire prone blocks.",
@@ -656,13 +656,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-42",
     "path": "/nsw/upvc-windows-and-doors-hornsby",
-    "type": "page",
+    "type": "location",
     "title": "uPVC Windows Hornsby | BAL Rated & Double Glazed",
     "seoTitle": "uPVC Windows Hornsby | BAL Rated & Double Glazed",
     "seoDescription": "uPVC windows and doors for Hornsby and the Upper North Shore: BAL rated systems for bushland blocks, acoustic glass near the highway and rail. Free measure.",
@@ -672,13 +672,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-43",
     "path": "/nsw/upvc-windows-and-doors-newcastle",
-    "type": "page",
+    "type": "location",
     "title": "Double Glazing Newcastle | uPVC Windows & Doors for Salt Air",
     "seoTitle": "Double Glazing Newcastle | uPVC Windows & Doors for Salt Air",
     "seoDescription": "Double glazed uPVC windows and doors for Newcastle and Lake Macquarie: frames that do not corrode in salt air, acoustic glass near rail and port. Free quote.",
@@ -688,13 +688,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-44",
     "path": "/nsw/upvc-windows-and-doors-sutherland-shire",
-    "type": "page",
+    "type": "location",
     "title": "uPVC Windows Sutherland Shire | Coastal Double Glazing",
     "seoTitle": "uPVC Windows Sutherland Shire | Coastal Double Glazing",
     "seoDescription": "uPVC windows and doors for the Sutherland Shire: acoustic glass under the flight path, frames that suit salt air in Cronulla, BAL options on bushland blocks.",
@@ -704,13 +704,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-45",
     "path": "/nsw/upvc-windows-and-doors-sydney-cbd",
-    "type": "page",
+    "type": "location",
     "title": "uPVC Windows Sydney CBD | Quieter Apartments & Terraces",
     "seoTitle": "uPVC Windows Sydney CBD | Quieter Apartments & Terraces",
     "seoDescription": "Acoustic double glazed uPVC windows and balcony doors for Sydney CBD and inner city apartments and terraces, with strata approval support. Free quote.",
@@ -720,7 +720,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T02:55:19.968Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:55:19.968Z",
+    "updatedAt": "2026-11-29T02:56:26.744Z",
     "updatedBy": "derek"
   }
 ]
