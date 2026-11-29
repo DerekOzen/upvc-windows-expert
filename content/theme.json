@@ -9,7 +9,7 @@
     "enabled": true,
     "position": "br",
     "shape": "round",
-    "icon": "caret",
+    "icon": "chevrons",
     "bg": "#a20c2b",
     "fg": "#ffffff",
     "size": 48
