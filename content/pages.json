@@ -853,7 +853,7 @@
   },
   {
     "id": "pg-55",
-    "path": "/upvc-windows-and-doors-canberra",
+    "path": "/act/upvc-windows-and-doors-canberra",
     "type": "location",
     "title": "Double Glazing Canberra | uPVC Double & Triple Glazed",
     "seoTitle": "Double Glazing Canberra | uPVC Double & Triple Glazed",
@@ -861,10 +861,10 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T03:06:49.297Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T03:06:49.297Z",
+    "updatedAt": "2026-11-29T03:07:49.851Z",
     "updatedBy": "derek"
   }
 ]
