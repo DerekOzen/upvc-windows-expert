@@ -1094,8 +1094,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:17:42.433Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:12:34.120Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/sliding-door-7.jpeg",
+    "featuredImageAlt": "Wide uPVC sliding doors open to a balcony overlooking the water"
   },
   {
     "id": "pg-63",
