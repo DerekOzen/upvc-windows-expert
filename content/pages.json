@@ -415,5 +415,53 @@
     "createdBy": "derek",
     "updatedAt": "2026-11-29T01:35:50.492Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-27",
+    "path": "/upvc-windows-and-doors-for-new-homes",
+    "type": "page",
+    "title": "New Home Windows & Doors NSW | Custom uPVC, Whole House",
+    "seoTitle": "New Home Windows & Doors NSW | Custom uPVC, Whole House",
+    "seoDescription": "Custom uPVC windows and doors for new homes, knockdown rebuilds and owner builders: one schedule, one quote, BASIX and BAL ready glazing, staged delivery.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-11-29T01:35:55.813Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-11-29T01:35:55.813Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-28",
+    "path": "/window-frames",
+    "type": "page",
+    "title": "uPVC Window Frames NSW | Multi Chamber, Made to Measure",
+    "seoTitle": "uPVC Window Frames NSW | Multi Chamber, Made to Measure",
+    "seoDescription": "uPVC window frames built on European multi chamber profiles: steel reinforced, thermally efficient and low maintenance. Supplied and installed across NSW.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-11-29T01:35:55.813Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-11-29T01:35:55.813Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-29",
+    "path": "/window-replacement",
+    "type": "page",
+    "title": "Window Replacement Sydney & NSW | Replace Aluminium Windows",
+    "seoTitle": "Window Replacement Sydney & NSW | Replace Aluminium Windows",
+    "seoDescription": "Window replacement for tired aluminium and timber frames: made-to-measure uPVC windows fitted to your openings, old frames removed and recycled. Free quote.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-11-29T01:35:55.813Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-11-29T01:35:55.813Z",
+    "updatedBy": "derek"
   }
 ]
