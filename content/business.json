@@ -4,12 +4,19 @@
   "phone": "02 8747 0471",
   "email": "info@upvcwindowsexpert.com.au",
   "url": "https://upvcwindowsexpert.com.au/",
-  "streetAddress": "Unit 4 / 55-57 Newton Rd, , NSW, 2164",
+  "streetAddress": "Unit 4 / 55-57 Newton Rd",
   "suburb": "Wetherill Park",
   "state": "NSW",
   "postcode": "2164",
   "country": "AU",
   "areaServed": "New South Wales",
-  "openingHours": "Mon to Sat 8am to 5pm Sunday Closed",
-  "priceRange": "$-$$$"
+  "openingHours": "Monday to Friday 8am to 5pm, Saturday 8am to 2pm, Sunday Closed",
+  "priceRange": "$$-$$$",
+  "latitude": "-33.84955836265075",
+  "longitude": "150.8858528576717",
+  "logo": "https://upvcwindowsexpert.com.au/uploads/uwe-logo-horizontal.png",
+  "image": "https://upvcwindowsexpert.com.au/uploads/black-upvc-pavilion-wide.webp",
+  "facebook": "https://www.facebook.com/people/UPVC-Windows-expert/100093111865339/",
+  "instagram": "https://www.instagram.com/upvc.windows.expert/",
+  "linkedin": "https://www.linkedin.com/company/upvc-windows-expert/"
 }
