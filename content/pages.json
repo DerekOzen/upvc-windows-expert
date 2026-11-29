@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "pg-1",
+    "path": "/home",
+    "type": "page",
+    "title": "Home",
+    "seoTitle": "uPVC Windows & Doors Sydney & NSW | Made in Wetherill Park",
+    "seoDescription": "European-engineered uPVC windows and doors for NSW: double glazed, acoustic, triple glazed and BAL-40 bushfire rated. Made to measure. Free measure and quote.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "updatedAt": "2026-11-29T00:21:25.982Z",
+    "updatedBy": "derek",
+    "createdAt": "2026-11-29T00:21:25.982Z",
+    "createdBy": "derek"
+  }
+]
