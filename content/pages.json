@@ -250,7 +250,7 @@
   },
   {
     "id": "pg-23",
-    "path": "/window-replacement-2",
+    "path": "/window-replacement",
     "type": "page",
     "title": "Window Replacement Sydney & NSW | Replace Aluminium Windows",
     "seoTitle": "Window Replacement Sydney & NSW | Replace Aluminium Windows",
@@ -258,10 +258,11 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T00:54:07.505Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:54:07.505Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T00:59:00.048Z",
+    "updatedBy": "derek",
+    "category": "Services"
   }
 ]
