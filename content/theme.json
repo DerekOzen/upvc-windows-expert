@@ -1,0 +1,17 @@
+{
+  "colors": [],
+  "fonts": {
+    "heading": "",
+    "body": "",
+    "button": ""
+  },
+  "backToTop": {
+    "enabled": true,
+    "position": "br",
+    "shape": "round",
+    "icon": "caret",
+    "bg": "#a20c2b",
+    "fg": "#ffffff",
+    "size": 48
+  }
+}
