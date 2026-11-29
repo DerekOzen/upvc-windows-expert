@@ -318,8 +318,9 @@
     "status": "published",
     "createdAt": "2026-11-29T02:20:35.722Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:24:36.953Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T02:24:57.102Z",
+    "updatedBy": "derek",
+    "noindex": true
   },
   {
     "id": "pg-21",
