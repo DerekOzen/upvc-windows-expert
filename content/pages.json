@@ -1130,8 +1130,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:17:42.433Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:12:48.840Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/sliding-window-1.jpeg",
+    "featuredImageAlt": "Black uPVC sliding windows looking out to trees"
   },
   {
     "id": "pg-65",
