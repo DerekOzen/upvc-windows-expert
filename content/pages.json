@@ -877,9 +877,11 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:16:24.492Z",
+    "updatedAt": "2026-11-29T22:11:07.016Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/black-upvc-narrow-window-cladding.webp",
+    "featuredImageAlt": "Narrow black uPVC window set in vertical cladding"
   },
   {
     "id": "pg-51",
