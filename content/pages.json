@@ -932,8 +932,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:17:42.433Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:11:27.856Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/awning-window-1.jpeg",
+    "featuredImageAlt": "White uPVC awning window above a kitchen sink, inside a timber reveal"
   },
   {
     "id": "pg-54",
