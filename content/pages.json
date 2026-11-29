@@ -83,7 +83,7 @@
   {
     "id": "pg-6",
     "path": "/upvc-tilt-and-turn-windows",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Tilt & Turn Windows Sydney | Double Glazed, Made in NSW",
     "seoTitle": "uPVC Tilt & Turn Windows Sydney | Double Glazed, Made in NSW",
     "seoDescription": "European tilt and turn windows in uPVC: secure tilt ventilation, inward turn for cleaning, and double, triple or acoustic glazing. Made to measure in NSW.",
@@ -93,7 +93,7 @@
     "status": "published",
     "createdAt": "2026-11-29T00:23:02.602Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:23:21.751Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
@@ -115,7 +115,7 @@
   {
     "id": "pg-8",
     "path": "/acoustic-doors",
-    "type": "page",
+    "type": "service",
     "title": "Acoustic Doors NSW | Noise Reduction uPVC Sliding & Hinged",
     "seoTitle": "Acoustic Doors NSW | Noise Reduction uPVC Sliding & Hinged",
     "seoDescription": "External acoustic doors for noisy NSW homes: heavier sealed glass, compression seals and lift and slide or hinged uPVC frames. Free measure and quote.",
@@ -125,13 +125,13 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-9",
     "path": "/bushfire-windows-and-doors",
-    "type": "page",
+    "type": "service",
     "title": "BAL-40 Windows & Doors NSW | Bushfire Rated uPVC Systems",
     "seoTitle": "BAL-40 Windows & Doors NSW | Bushfire Rated uPVC Systems",
     "seoDescription": "Bushfire rated uPVC windows and doors tested to BAL-40 for NSW blocks rated BAL-12.5 to BAL-40. Matched to your BAL report. Free measure and quote.",
@@ -141,13 +141,13 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-10",
     "path": "/double-glazed-windows-and-doors",
-    "type": "page",
+    "type": "service",
     "title": "Double Glazed Windows Sydney & NSW | uPVC, Made to Measure",
     "seoTitle": "Double Glazed Windows Sydney & NSW | uPVC, Made to Measure",
     "seoDescription": "Double glazed uPVC windows and doors made to measure in NSW. Low-E and argon as standard, honest pricing factors, our own installers and a free quote.",
@@ -157,13 +157,13 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-11",
     "path": "/european-upvc-windows-and-doors",
-    "type": "page",
+    "type": "service",
     "title": "European Windows Sydney | Deceuninck uPVC & Roto Hardware",
     "seoTitle": "European Windows Sydney | Deceuninck uPVC & Roto Hardware",
     "seoDescription": "European-engineered uPVC windows and doors: Deceuninck profiles, Roto hardware and accredited glass, fabricated in Wetherill Park for NSW conditions.",
@@ -173,13 +173,13 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-12",
     "path": "/noise-reduction-windows",
-    "type": "page",
+    "type": "service",
     "title": "Noise Reduction Windows NSW | Acoustic uPVC Glazing",
     "seoTitle": "Noise Reduction Windows NSW | Acoustic uPVC Glazing",
     "seoDescription": "Noise reduction windows for homes on main roads, rail lines and flight paths. Acoustic laminated double glazing in uPVC frames. Book a free measure and quote.",
@@ -189,13 +189,13 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-13",
     "path": "/triple-glazed-windows",
-    "type": "page",
+    "type": "service",
     "title": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
     "seoTitle": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
     "seoDescription": "Triple glazing in made-to-measure uPVC windows and doors for cold NSW and Canberra homes, with honest advice on double vs triple. Book a free measure and quote.",
@@ -205,13 +205,13 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-14",
     "path": "/window-frames",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Window Frames NSW | Multi Chamber, Made to Measure",
     "seoTitle": "uPVC Window Frames NSW | Multi Chamber, Made to Measure",
     "seoDescription": "uPVC window frames built on European multi chamber profiles: steel reinforced, thermally efficient and low maintenance. Supplied and installed across NSW.",
@@ -221,13 +221,13 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-15",
     "path": "/window-replacement",
-    "type": "page",
+    "type": "service",
     "title": "Window Replacement Sydney & NSW | Replace Aluminium Windows",
     "seoTitle": "Window Replacement Sydney & NSW | Replace Aluminium Windows",
     "seoDescription": "Window replacement for tired aluminium and timber frames: made-to-measure uPVC windows fitted to your openings, old frames removed and recycled. Free quote.",
@@ -237,7 +237,7 @@
     "status": "published",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:24:34.683Z",
+    "updatedAt": "2026-11-29T00:25:17.718Z",
     "updatedBy": "derek"
   }
 ]
