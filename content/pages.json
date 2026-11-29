@@ -190,11 +190,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-11-29T00:24:21.064Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:25:17.718Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T00:57:01.439Z",
+    "updatedBy": "derek",
+    "isHome": false
   },
   {
     "id": "pg-13",
