@@ -392,8 +392,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:17:42.433Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:06:14.744Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/new-build-dark-facade-upvc-windows.webp",
+    "featuredImageAlt": "New build facade with uPVC windows in dark and cream render"
   },
   {
     "id": "pg-24",
