@@ -833,5 +833,37 @@
     "createdBy": "derek",
     "updatedAt": "2026-11-29T03:05:52.768Z",
     "updatedBy": "derek"
+  },
+  {
+    "id": "pg-54",
+    "path": "/areas-we-serve-2",
+    "type": "location",
+    "title": "Areas We Serve | uPVC Windows & Doors NSW and ACT",
+    "seoTitle": "Areas We Serve | uPVC Windows & Doors NSW and ACT",
+    "seoDescription": "uPVC windows and doors supplied and installed across Sydney, regional NSW and Canberra. Find your area and the glazing that suits its climate.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-11-29T03:06:49.297Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-11-29T03:06:49.297Z",
+    "updatedBy": "derek"
+  },
+  {
+    "id": "pg-55",
+    "path": "/upvc-windows-and-doors-canberra",
+    "type": "location",
+    "title": "Double Glazing Canberra | uPVC Double & Triple Glazed",
+    "seoTitle": "Double Glazing Canberra | uPVC Double & Triple Glazed",
+    "seoDescription": "Double glazing for Canberra's frosty winters: uPVC windows and doors with Low-E, argon and triple glazing, made to measure and installed across the ACT.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-11-29T03:06:49.297Z",
+    "createdBy": "derek",
+    "updatedAt": "2026-11-29T03:06:49.297Z",
+    "updatedBy": "derek"
   }
 ]
