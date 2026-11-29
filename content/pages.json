@@ -1689,8 +1689,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:08:01.740Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:18:01.070Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:14:33.677Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/why-a-window-will-not-close-properly-and-what-it-tells-you.jpg",
+    "featuredImageAlt": "Why a Window Will Not Close Properly, and What It Tells You"
   },
   {
     "id": "pg-96",
