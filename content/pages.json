@@ -1744,8 +1744,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:08:01.740Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:16:41.581Z",
+    "updatedAt": "2026-11-29T22:14:54.666Z",
     "updatedBy": "derek",
-    "category": "Services"
+    "category": "Services",
+    "featuredImage": "/uploads/white-upvc-window-red-brick-home.webp",
+    "featuredImageAlt": "White uPVC window in a red brick home"
   }
 ]
