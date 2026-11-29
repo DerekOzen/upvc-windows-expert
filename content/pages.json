@@ -428,8 +428,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:17:42.433Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:06:29.649Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/does-double-glazing-reduce-noise-what-the-numbers-mean.jpg",
+    "featuredImageAlt": "Double glazed windows helping reduce outside noise in a modern home"
   },
   {
     "id": "pg-26",
