@@ -333,7 +333,7 @@
   },
   {
     "id": "pg-21",
-    "path": "/triple-glazed-windows-2",
+    "path": "/triple-glazed-windows",
     "type": "page",
     "title": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
     "seoTitle": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
@@ -341,11 +341,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T00:54:07.505Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:54:07.505Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T00:57:45.286Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-22",
