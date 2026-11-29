@@ -769,8 +769,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:17:42.433Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:10:27.692Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/black-upvc-pavilion-wide.webp",
+    "featuredImageAlt": "Wide view of a pavilion wrapped in black uPVC windows, doors and highlights"
   },
   {
     "id": "pg-45",
