@@ -1373,8 +1373,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:08:01.740Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:20:03.452Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:09:55.096Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/white-upvc-bay-window-brick-exterior.webp",
+    "featuredImageAlt": "White uPVC bay window on a red brick home"
   },
   {
     "id": "pg-81",
