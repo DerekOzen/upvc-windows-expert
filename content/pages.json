@@ -243,7 +243,7 @@
   },
   {
     "id": "pg-16",
-    "path": "/acoustic-doors-2",
+    "path": "/acoustic-doors",
     "type": "page",
     "title": "Acoustic Doors NSW | Noise Reduction uPVC Sliding & Hinged",
     "seoTitle": "Acoustic Doors NSW | Noise Reduction uPVC Sliding & Hinged",
@@ -251,11 +251,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T00:54:07.505Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:54:07.505Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T00:54:39.266Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-17",
