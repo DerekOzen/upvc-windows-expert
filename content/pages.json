@@ -823,9 +823,11 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:15:39.450Z",
+    "updatedAt": "2026-11-29T22:10:49.383Z",
     "updatedBy": "derek",
-    "category": "Blog"
+    "category": "Blog",
+    "featuredImage": "/uploads/strata-window-replacement-in-nsw-how-the-approval-works.jpg",
+    "featuredImageAlt": "Apartment building windows in a NSW strata scheme"
   },
   {
     "id": "pg-48",
