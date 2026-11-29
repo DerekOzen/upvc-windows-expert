@@ -1130,8 +1130,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:19:51.990Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T15:32:40.805Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/white-upvc-windows-dormer-loft.webp",
+    "featuredImageAlt": "White uPVC windows in a dark weatherboard loft dormer"
   },
   {
     "id": "pg-72",
