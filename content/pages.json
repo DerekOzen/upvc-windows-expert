@@ -277,7 +277,7 @@
   },
   {
     "id": "pg-18",
-    "path": "/double-glazed-windows-and-doors-2",
+    "path": "/double-glazed-windows-and-doors",
     "type": "page",
     "title": "Double Glazed Windows Sydney & NSW | uPVC, Made to Measure",
     "seoTitle": "Double Glazed Windows Sydney & NSW | uPVC, Made to Measure",
@@ -285,11 +285,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T00:54:07.505Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:54:07.505Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T00:55:23.224Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-19",
