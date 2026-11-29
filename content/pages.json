@@ -1355,8 +1355,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:08:01.740Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:20:03.452Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:09:48.242Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/white-upvc-window-replacement-brick-wall.webp",
+    "featuredImageAlt": "White uPVC replacement window in a painted brick wall"
   },
   {
     "id": "pg-80",
