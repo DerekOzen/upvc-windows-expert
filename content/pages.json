@@ -263,7 +263,7 @@
   },
   {
     "id": "pg-17",
-    "path": "/bushfire-windows-and-doors-2",
+    "path": "/bushfire-windows-and-doors",
     "type": "page",
     "title": "BAL-40 Windows & Doors NSW | Bushfire Rated uPVC Systems",
     "seoTitle": "BAL-40 Windows & Doors NSW | Bushfire Rated uPVC Systems",
@@ -271,11 +271,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T00:54:07.505Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T00:54:07.505Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T00:56:39.573Z",
+    "updatedBy": "derek",
+    "category": "Services"
   },
   {
     "id": "pg-18",
