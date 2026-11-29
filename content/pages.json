@@ -531,7 +531,7 @@
   },
   {
     "id": "pg-34",
-    "path": "/upvc-windows-and-doors-blue-mountains",
+    "path": "/nsw/upvc-windows-and-doors-blue-mountains",
     "type": "page",
     "title": "uPVC Windows Blue Mountains | BAL-40 & Double Glazed",
     "seoTitle": "uPVC Windows Blue Mountains | BAL-40 & Double Glazed",
@@ -539,11 +539,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-11-29T02:20:41.306Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T02:20:41.306Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T02:22:42.652Z",
+    "updatedBy": "derek",
+    "category": "Locations"
   },
   {
     "id": "pg-35",
