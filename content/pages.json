@@ -356,8 +356,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:18:01.070Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:06:00.393Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/casement-vs-awning-windows-how-to-choose.jpg",
+    "featuredImageAlt": "Casement vs Awning Windows: How to Choose"
   },
   {
     "id": "pg-22",
