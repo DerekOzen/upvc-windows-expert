@@ -174,8 +174,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:18:01.070Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T15:33:17.503Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/are-double-glazed-windows-worth-it-in-australia.jpg",
+    "featuredImageAlt": "Modern Australian home with uPVC double glazed windows"
   },
   {
     "id": "pg-12",
