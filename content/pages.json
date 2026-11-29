@@ -410,8 +410,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:09:11.660Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:06:22.370Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/new-build-facade-black-upvc-windows.webp",
+    "featuredImageAlt": "Modern new build facade with black uPVC windows between rendered columns"
   },
   {
     "id": "pg-25",
