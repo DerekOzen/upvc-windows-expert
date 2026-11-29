@@ -1,0 +1,240 @@
+[
+  {
+    "from": "/nsw/upvc-doors-bathurst",
+    "to": "/nsw/upvc-windows-and-doors-bathurst",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-doors-bathurst"
+  },
+  {
+    "from": "/nsw/upvc-windows-eglinton",
+    "to": "/nsw/upvc-windows-and-doors-bathurst",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-eglinton"
+  },
+  {
+    "from": "/nsw/upvc-windows-raglan",
+    "to": "/nsw/upvc-windows-and-doors-bathurst",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-raglan"
+  },
+  {
+    "from": "/nsw/upvc-doors-leura",
+    "to": "/nsw/upvc-windows-and-doors-blue-mountains",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-doors-leura"
+  },
+  {
+    "from": "/nsw/upvc-windows-blaxland",
+    "to": "/nsw/upvc-windows-and-doors-blue-mountains",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-blaxland"
+  },
+  {
+    "from": "/nsw/upvc-windows-glenbrook",
+    "to": "/nsw/upvc-windows-and-doors-blue-mountains",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-glenbrook"
+  },
+  {
+    "from": "/nsw/upvc-windows-lawson",
+    "to": "/nsw/upvc-windows-and-doors-blue-mountains",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-lawson"
+  },
+  {
+    "from": "/nsw/upvc-windows-springwood",
+    "to": "/nsw/upvc-windows-and-doors-blue-mountains",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-springwood"
+  },
+  {
+    "from": "/nsw/upvc-windows-wentworth-falls",
+    "to": "/nsw/upvc-windows-and-doors-blue-mountains",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-wentworth-falls"
+  },
+  {
+    "from": "/nsw/upvc-windows-winmalee",
+    "to": "/nsw/upvc-windows-and-doors-blue-mountains",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-winmalee"
+  },
+  {
+    "from": "/nsw/upvc-doors-camden",
+    "to": "/nsw/upvc-windows-and-doors-camden",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-doors-camden"
+  },
+  {
+    "from": "/nsw/upvc-doors-islington",
+    "to": "/nsw/upvc-windows-and-doors-newcastle",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-doors-islington"
+  },
+  {
+    "from": "/nsw/upvc-windows-newcastle",
+    "to": "/nsw/upvc-windows-and-doors-newcastle",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-newcastle"
+  },
+  {
+    "from": "/nsw/upvc-windows-orange",
+    "to": "/nsw/upvc-windows-and-doors-orange",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-orange"
+  },
+  {
+    "from": "/nsw/upvc-windows-heathcote",
+    "to": "/nsw/upvc-windows-and-doors-sutherland-shire",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/nsw/upvc-windows-heathcote"
+  },
+  {
+    "from": "/upvc-windows-expert-lp",
+    "to": "/",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/upvc-windows-expert-lp"
+  },
+  {
+    "from": "/from-aluminium-to-upvc-in-2026-does-switching-frame-material-really-boost-double-glazed-performance",
+    "to": "/aluminium-vs-upvc-window-frames-in-nsw-energy-performance-maintenance-and-longevity-compared",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/from-aluminium-to-upvc-in-2026-does-switching-frame-material-really-boost-double-glazed-performance"
+  },
+  {
+    "from": "/is-switching-from-aluminium-to-upvc-worth-it-in-2026",
+    "to": "/aluminium-vs-upvc-window-frames-in-nsw-energy-performance-maintenance-and-longevity-compared",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/is-switching-from-aluminium-to-upvc-worth-it-in-2026"
+  },
+  {
+    "from": "/upvc-vs-aluminium-in-2026-which-frame-handles-nsws-harsher-climate-swings-better",
+    "to": "/aluminium-vs-upvc-window-frames-in-nsw-energy-performance-maintenance-and-longevity-compared",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/upvc-vs-aluminium-in-2026-which-frame-handles-nsws-harsher-climate-swings-better"
+  },
+  {
+    "from": "/how-does-fitting-a-double-glazed-window-affect-comfort",
+    "to": "/are-double-glazed-windows-worth-it",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/how-does-fitting-a-double-glazed-window-affect-comfort"
+  },
+  {
+    "from": "/is-installing-double-glazed-windows-right-for-your-home",
+    "to": "/are-double-glazed-windows-worth-it",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/is-installing-double-glazed-windows-right-for-your-home"
+  },
+  {
+    "from": "/why-choose-pvc-french-windows-instead-of-traditional-windows",
+    "to": "/can-you-customise-upvc-french-style-windows",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/why-choose-pvc-french-windows-instead-of-traditional-windows"
+  },
+  {
+    "from": "/double-glazed-windows-and-doors-lp",
+    "to": "/double-glazed-windows-and-doors",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/double-glazed-windows-and-doors-lp"
+  },
+  {
+    "from": "/landing-page",
+    "to": "/double-glazed-windows-and-doors",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/landing-page"
+  },
+  {
+    "from": "/upvc-windows-lp",
+    "to": "/services",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/upvc-windows-lp"
+  },
+  {
+    "from": "/how-upvc-tilt-and-turn-windows-improve-comfort-security-and-ventilation",
+    "to": "/tilt-and-turn-vs-standard-windows-ventilation-security-and-comfort",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/how-upvc-tilt-and-turn-windows-improve-comfort-security-and-ventilation"
+  },
+  {
+    "from": "/is-installing-bifold-doors-worth-it-for-your-home",
+    "to": "/upvc-bifold-doors",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/is-installing-bifold-doors-worth-it-for-your-home"
+  },
+  {
+    "from": "/which-home-styles-suit-the-upvc-sliding-door-frame",
+    "to": "/upvc-sliding-doors",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/which-home-styles-suit-the-upvc-sliding-door-frame"
+  },
+  {
+    "from": "/why-is-upvc-window-framing-a-smart-choice-for-homes",
+    "to": "/upvc-window-frames-guide",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/why-is-upvc-window-framing-a-smart-choice-for-homes"
+  },
+  {
+    "from": "/what-affects-the-cost-of-replacing-windows-with-double-glazing",
+    "to": "/what-affects-upvc-window-costs-in-nsw",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/what-affects-the-cost-of-replacing-windows-with-double-glazing"
+  },
+  {
+    "from": "/why-upvc-frames-remain-the-go-to-choice-for-energy-efficient-home-upgrades-in-2026",
+    "to": "/what-are-the-advantages-of-upvc-windows-and-doors",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/why-upvc-frames-remain-the-go-to-choice-for-energy-efficient-home-upgrades-in-2026"
+  },
+  {
+    "from": "/why-upvc-frames-remain-the-low-maintenance-favourite-for-nsw-homes-in-2026",
+    "to": "/what-are-the-advantages-of-upvc-windows-and-doors",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/why-upvc-frames-remain-the-low-maintenance-favourite-for-nsw-homes-in-2026"
+  },
+  {
+    "from": "/when-should-you-consider-installing-slide-in-doors",
+    "to": "/when-should-you-replace-old-windows-with-upvc-tilt-and-turn-windows",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/when-should-you-consider-installing-slide-in-doors"
+  },
+  {
+    "from": "/reno-now-pay-later",
+    "to": "/contact",
+    "code": 301,
+    "at": "2026-11-29T05:59:24.425Z",
+    "fromRaw": "/reno-now-pay-later"
+  }
+]
