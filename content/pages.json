@@ -1301,8 +1301,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:20:03.452Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T22:09:26.852Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/black-upvc-pavilion-garden-view.webp",
+    "featuredImageAlt": "Pavilion lined with black uPVC windows and doors looking out to the garden"
   },
   {
     "id": "pg-77",
