@@ -52,7 +52,7 @@
   {
     "id": "pg-4",
     "path": "/acoustic-doors",
-    "type": "page",
+    "type": "service",
     "title": "Acoustic Doors NSW | Noise Reduction uPVC Sliding & Hinged",
     "seoTitle": "Acoustic Doors NSW | Noise Reduction uPVC Sliding & Hinged",
     "seoDescription": "External acoustic doors for noisy NSW homes: heavier sealed glass, compression seals and lift and slide or hinged uPVC frames. Free measure and quote.",
@@ -62,7 +62,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:43.980Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -260,7 +260,7 @@
   {
     "id": "pg-17",
     "path": "/builders-and-developers",
-    "type": "page",
+    "type": "service",
     "title": "Window Suppliers Sydney for Builders | uPVC Manufacturer",
     "seoTitle": "Window Suppliers Sydney for Builders | uPVC Manufacturer",
     "seoDescription": "A Wetherill Park uPVC window manufacturer for builders and developers. Send your window schedule for a supply or supply-and-install price, with staged delivery.",
@@ -270,13 +270,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:43.980Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-18",
     "path": "/bushfire-windows-and-doors",
-    "type": "page",
+    "type": "service",
     "title": "BAL-40 Windows & Doors NSW | Bushfire Rated uPVC Systems",
     "seoTitle": "BAL-40 Windows & Doors NSW | Bushfire Rated uPVC Systems",
     "seoDescription": "Bushfire rated uPVC windows and doors tested to BAL-40 for NSW blocks rated BAL-12.5 to BAL-40. Matched to your BAL report. Free measure and quote.",
@@ -286,7 +286,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:43.980Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -356,7 +356,7 @@
   {
     "id": "pg-23",
     "path": "/commercial-windows",
-    "type": "page",
+    "type": "service",
     "title": "Commercial Windows Sydney & NSW | uPVC Glazing Projects",
     "seoTitle": "Commercial Windows Sydney & NSW | uPVC Glazing Projects",
     "seoDescription": "Commercial and multi-residential uPVC windows and doors: acoustic and thermal glazing to specification, fabricated in Wetherill Park and supplied across NSW.",
@@ -366,7 +366,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:43.980Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -388,7 +388,7 @@
   {
     "id": "pg-25",
     "path": "/does-double-glazing-reduce-noise",
-    "type": "page",
+    "type": "service",
     "title": "Does Double Glazing Reduce Noise? What Numbers Mean",
     "seoTitle": "Does Double Glazing Reduce Noise? What Numbers Mean",
     "seoDescription": "Does double glazing reduce noise? Learn how glass thickness, air gaps, seals and Rw ratings work together, and how to read the acoustic numbers properly.",
@@ -398,7 +398,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:43.980Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -436,7 +436,7 @@
   {
     "id": "pg-28",
     "path": "/double-glazed-windows-and-doors",
-    "type": "page",
+    "type": "service",
     "title": "Double Glazed Windows Sydney & NSW | uPVC, Made to Measure",
     "seoTitle": "Double Glazed Windows Sydney & NSW | uPVC, Made to Measure",
     "seoDescription": "Double glazed uPVC windows and doors made to measure in NSW. Low-E and argon as standard, honest pricing factors, our own installers and a free quote.",
@@ -446,13 +446,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:49.815Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-29",
     "path": "/european-upvc-windows-and-doors",
-    "type": "page",
+    "type": "service",
     "title": "European Windows Sydney | Deceuninck uPVC & Roto Hardware",
     "seoTitle": "European Windows Sydney | Deceuninck uPVC & Roto Hardware",
     "seoDescription": "European-engineered uPVC windows and doors: Deceuninck profiles, Roto hardware and accredited glass, fabricated in Wetherill Park for NSW conditions.",
@@ -462,7 +462,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:49.815Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -660,7 +660,7 @@
   {
     "id": "pg-42",
     "path": "/noise-reduction-windows",
-    "type": "page",
+    "type": "service",
     "title": "Noise Reduction Windows NSW | Acoustic uPVC Glazing",
     "seoTitle": "Noise Reduction Windows NSW | Acoustic uPVC Glazing",
     "seoDescription": "Noise reduction windows for homes on main roads, rail lines and flight paths. Acoustic laminated double glazing in uPVC frames. Book a free measure and quote.",
@@ -670,7 +670,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:49.815Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -692,7 +692,7 @@
   {
     "id": "pg-44",
     "path": "/services",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Windows and Doors Range | Styles, Glazing & Projects",
     "seoTitle": "uPVC Windows and Doors Range | Styles, Glazing & Projects",
     "seoDescription": "Every uPVC window and door we make, sorted by performance (acoustic, thermal, bushfire), by style and by project type. Made to measure in NSW.",
@@ -702,7 +702,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:49.815Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -724,7 +724,7 @@
   {
     "id": "pg-46",
     "path": "/strata-and-apartment-windows",
-    "type": "page",
+    "type": "service",
     "title": "Strata Window Replacement Sydney | Apartment uPVC Windows",
     "seoTitle": "Strata Window Replacement Sydney | Apartment uPVC Windows",
     "seoDescription": "Strata and apartment window replacement for owners corporations and strata managers: scoped, quoted per lot or building, acoustic glazing and approvals support.",
@@ -734,7 +734,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:49.815Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -820,7 +820,7 @@
   {
     "id": "pg-52",
     "path": "/triple-glazed-windows",
-    "type": "page",
+    "type": "service",
     "title": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
     "seoTitle": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
     "seoDescription": "Triple glazing in made-to-measure uPVC windows and doors for cold NSW and Canberra homes, with honest advice on double vs triple. Book a free measure and quote.",
@@ -830,13 +830,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:49.815Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:49.815Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-53",
     "path": "/upvc-awning-windows",
-    "type": "page",
+    "type": "service",
     "title": "Awning Windows Sydney & NSW | uPVC, Hinged at the Top",
     "seoTitle": "Awning Windows Sydney & NSW | uPVC, Hinged at the Top",
     "seoDescription": "uPVC awning windows that ventilate in light rain and seal tight when closed. Double, acoustic or BAL-40 glazing, made to measure across NSW.",
@@ -846,13 +846,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-54",
     "path": "/upvc-bay-windows",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Bay Windows NSW | Double Glazed, Made to Measure",
     "seoTitle": "uPVC Bay Windows NSW | Double Glazed, Made to Measure",
     "seoDescription": "Made-to-measure uPVC bay windows with double or triple glazing: more light and space without the cold glass of an old timber or aluminium bay.",
@@ -862,13 +862,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-55",
     "path": "/upvc-bifold-doors",
-    "type": "page",
+    "type": "service",
     "title": "Bifold Doors Sydney | Double Glazed uPVC Bi Fold Doors",
     "seoTitle": "Bifold Doors Sydney | Double Glazed uPVC Bi Fold Doors",
     "seoDescription": "Double glazed uPVC bifold doors that open a whole wall: panel options, threshold choices, acoustic and BAL-40 glazing. Made to measure across NSW.",
@@ -878,13 +878,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-56",
     "path": "/upvc-casement-windows",
-    "type": "page",
+    "type": "service",
     "title": "Casement Windows Sydney | uPVC Side-Hung, Made in NSW",
     "seoTitle": "Casement Windows Sydney | uPVC Side-Hung, Made in NSW",
     "seoDescription": "uPVC casement windows with compression seals and multi point locks: wide views, strong sealing for noise and heat. Made to measure across NSW.",
@@ -894,13 +894,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-57",
     "path": "/upvc-fixed-windows",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Fixed Windows NSW | Fixed Glass, Double Glazed",
     "seoTitle": "uPVC Fixed Windows NSW | Fixed Glass, Double Glazed",
     "seoDescription": "Fixed uPVC windows for views, stairwells and high openings: the best sealing for noise and heat, with double, acoustic or triple glazing. Made to measure.",
@@ -910,13 +910,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-58",
     "path": "/upvc-french-doors",
-    "type": "page",
+    "type": "service",
     "title": "Double Glazed French Doors Sydney | uPVC French Doors",
     "seoTitle": "Double Glazed French Doors Sydney | uPVC French Doors",
     "seoDescription": "Double glazed uPVC French doors with multi point locking and slim sightlines, including tilt and turn French doors. Made to measure across NSW.",
@@ -926,13 +926,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-59",
     "path": "/upvc-french-windows",
-    "type": "page",
+    "type": "service",
     "title": "French Windows Sydney | Double Glazed uPVC, Made to Measure",
     "seoTitle": "French Windows Sydney | Double Glazed uPVC, Made to Measure",
     "seoDescription": "uPVC French windows with twin sashes and no fixed mullion: period character, modern double glazing and multi point security. Made to measure across NSW.",
@@ -942,13 +942,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-60",
     "path": "/upvc-hinged-doors",
-    "type": "page",
+    "type": "service",
     "title": "Front & Entry Doors Sydney | Double Glazed uPVC Hinged Doors",
     "seoTitle": "Front & Entry Doors Sydney | Double Glazed uPVC Hinged Doors",
     "seoDescription": "Double glazed uPVC front, entry and hinged glass doors with multi point locking, sidelights and acoustic or BAL-40 glazing. Made to measure across NSW.",
@@ -958,13 +958,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-61",
     "path": "/upvc-lift-and-slide-doors",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Lift and Slide Doors NSW | Large Panel, Low Threshold",
     "seoTitle": "uPVC Lift and Slide Doors NSW | Large Panel, Low Threshold",
     "seoDescription": "Lift and slide uPVC doors for wide openings: heavy panels that glide, drop onto their seals when closed and suit acoustic and triple glazing.",
@@ -974,13 +974,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-62",
     "path": "/upvc-sliding-doors",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Sliding Doors Sydney | Large Panels, Double Glazed",
     "seoTitle": "uPVC Sliding Doors Sydney | Large Panels, Double Glazed",
     "seoDescription": "Double glazed uPVC sliding doors for living areas and balconies: large panels, smooth rollers, acoustic and BAL-40 options. Made to measure across NSW.",
@@ -990,7 +990,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
@@ -1012,7 +1012,7 @@
   {
     "id": "pg-64",
     "path": "/upvc-sliding-windows",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Sliding Windows NSW | Smooth Track, Tight Seal",
     "seoTitle": "uPVC Sliding Windows NSW | Smooth Track, Tight Seal",
     "seoDescription": "Double glazed uPVC sliding windows for kitchens, hallways and tight spaces. Smooth tracks, secure locks and honest advice on sealing for noisy streets.",
@@ -1022,13 +1022,13 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
     "id": "pg-65",
     "path": "/upvc-tilt-and-turn-windows",
-    "type": "page",
+    "type": "service",
     "title": "uPVC Tilt & Turn Windows Sydney | Double Glazed, Made in NSW",
     "seoTitle": "uPVC Tilt & Turn Windows Sydney | Double Glazed, Made in NSW",
     "seoDescription": "European tilt and turn windows in uPVC: secure tilt ventilation, inward turn for cleaning, and double, triple or acoustic glazing. Made to measure in NSW.",
@@ -1038,7 +1038,7 @@
     "status": "draft",
     "createdAt": "2026-11-29T08:07:55.824Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:07:55.824Z",
+    "updatedAt": "2026-11-29T08:12:31.826Z",
     "updatedBy": "derek"
   },
   {
