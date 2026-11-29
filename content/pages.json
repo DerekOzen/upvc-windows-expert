@@ -192,8 +192,10 @@
     "status": "published",
     "createdAt": "2026-11-29T08:07:43.980Z",
     "createdBy": "derek",
-    "updatedAt": "2026-11-29T08:18:01.070Z",
-    "updatedBy": "derek"
+    "updatedAt": "2026-11-29T15:33:23.934Z",
+    "updatedBy": "derek",
+    "featuredImage": "/uploads/are-sliding-doors-still-the-most-cost-effective-indoor.jpg",
+    "featuredImageAlt": "Are sliding doors still the most cost-effective indoor-outdoor solution in 2026?"
   },
   {
     "id": "pg-13",
