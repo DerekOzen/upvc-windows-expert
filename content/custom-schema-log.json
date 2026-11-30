@@ -1,6 +1,401 @@
 {
   "batches": [
     {
+      "batchId": "csg-mx2ifm6k-73yw",
+      "at": "2026-11-30T00:08:41.228Z",
+      "count": 97,
+      "changes": [
+        {
+          "path": "/upvc-tilt-and-turn-windows",
+          "newRecordId": "SCHEMA-UWE-001"
+        },
+        {
+          "path": "/about",
+          "newRecordId": "SCHEMA-UWE-002"
+        },
+        {
+          "path": "/contact",
+          "newRecordId": "SCHEMA-UWE-003"
+        },
+        {
+          "path": "/thank-you",
+          "newRecordId": "SCHEMA-UWE-004"
+        },
+        {
+          "path": "/does-double-glazing-reduce-noise",
+          "newRecordId": "SCHEMA-UWE-005"
+        },
+        {
+          "path": "/noise-reduction-windows",
+          "newRecordId": "SCHEMA-UWE-006"
+        },
+        {
+          "path": "/acoustic-doors",
+          "newRecordId": "SCHEMA-UWE-007"
+        },
+        {
+          "path": "/triple-glazed-windows",
+          "newRecordId": "SCHEMA-UWE-008"
+        },
+        {
+          "path": "/bushfire-windows-and-doors",
+          "newRecordId": "SCHEMA-UWE-009"
+        },
+        {
+          "path": "/window-replacement",
+          "newRecordId": "SCHEMA-UWE-010"
+        },
+        {
+          "path": "/european-upvc-windows-and-doors",
+          "newRecordId": "SCHEMA-UWE-011"
+        },
+        {
+          "path": "/window-frames",
+          "newRecordId": "SCHEMA-UWE-012"
+        },
+        {
+          "path": "/builders-and-developers",
+          "newRecordId": "SCHEMA-UWE-013"
+        },
+        {
+          "path": "/strata-and-apartment-windows",
+          "newRecordId": "SCHEMA-UWE-014"
+        },
+        {
+          "path": "/upvc-windows-and-doors-for-new-homes",
+          "newRecordId": "SCHEMA-UWE-015"
+        },
+        {
+          "path": "/commercial-windows",
+          "newRecordId": "SCHEMA-UWE-016"
+        },
+        {
+          "path": "/how-to-prepare-a-window-schedule",
+          "newRecordId": "SCHEMA-UWE-017"
+        },
+        {
+          "path": "/strata-window-replacement-in-nsw",
+          "newRecordId": "SCHEMA-UWE-018"
+        },
+        {
+          "path": "/choosing-windows-and-doors-for-a-new-build-in-nsw",
+          "newRecordId": "SCHEMA-UWE-019"
+        },
+        {
+          "path": "/upvc-awning-windows",
+          "newRecordId": "SCHEMA-UWE-020"
+        },
+        {
+          "path": "/upvc-casement-windows",
+          "newRecordId": "SCHEMA-UWE-021"
+        },
+        {
+          "path": "/upvc-sliding-windows",
+          "newRecordId": "SCHEMA-UWE-022"
+        },
+        {
+          "path": "/upvc-french-windows",
+          "newRecordId": "SCHEMA-UWE-023"
+        },
+        {
+          "path": "/upvc-fixed-windows",
+          "newRecordId": "SCHEMA-UWE-024"
+        },
+        {
+          "path": "/upvc-bay-windows",
+          "newRecordId": "SCHEMA-UWE-025"
+        },
+        {
+          "path": "/upvc-lift-and-slide-doors",
+          "newRecordId": "SCHEMA-UWE-026"
+        },
+        {
+          "path": "/upvc-hinged-doors",
+          "newRecordId": "SCHEMA-UWE-027"
+        },
+        {
+          "path": "/upvc-french-doors",
+          "newRecordId": "SCHEMA-UWE-028"
+        },
+        {
+          "path": "/privacy-policy",
+          "newRecordId": "SCHEMA-UWE-029"
+        },
+        {
+          "path": "/terms-and-conditions",
+          "newRecordId": "SCHEMA-UWE-030"
+        },
+        {
+          "path": "/areas-we-serve",
+          "newRecordId": "SCHEMA-UWE-031"
+        },
+        {
+          "path": "/act/upvc-windows-and-doors-canberra",
+          "newRecordId": "SCHEMA-UWE-032"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-sydney-cbd",
+          "newRecordId": "SCHEMA-UWE-033"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-hornsby",
+          "newRecordId": "SCHEMA-UWE-034"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-hawkesbury",
+          "newRecordId": "SCHEMA-UWE-035"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-southern-highlands",
+          "newRecordId": "SCHEMA-UWE-036"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-goulburn",
+          "newRecordId": "SCHEMA-UWE-037"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-lithgow",
+          "newRecordId": "SCHEMA-UWE-038"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-batemans-bay",
+          "newRecordId": "SCHEMA-UWE-039"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-central-coast",
+          "newRecordId": "SCHEMA-UWE-040"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-wollongong",
+          "newRecordId": "SCHEMA-UWE-041"
+        },
+        {
+          "path": "/guides",
+          "newRecordId": "SCHEMA-UWE-042"
+        },
+        {
+          "path": "/blogs",
+          "newRecordId": "SCHEMA-UWE-043"
+        },
+        {
+          "path": "/thermally-broken-aluminium-vs-upvc-windows",
+          "newRecordId": "SCHEMA-UWE-044"
+        },
+        {
+          "path": "/how-to-soundproof-windows",
+          "newRecordId": "SCHEMA-UWE-045"
+        },
+        {
+          "path": "/acoustic-vs-laminated-glass",
+          "newRecordId": "SCHEMA-UWE-046"
+        },
+        {
+          "path": "/double-glazed-vs-triple-glazed-upvc-casement-windows-what-makes-sense-for-coastal-vs-inland-nsw-homes",
+          "newRecordId": "SCHEMA-UWE-047"
+        },
+        {
+          "path": "/bal-40-explained-do-you-need-bushfire-rated-windows-in-nsw",
+          "newRecordId": "SCHEMA-UWE-048"
+        },
+        {
+          "path": "/what-are-the-key-upvc-casement-window-benefits",
+          "newRecordId": "SCHEMA-UWE-049"
+        },
+        {
+          "path": "/which-materials-are-best-for-single-hinged-doors",
+          "newRecordId": "SCHEMA-UWE-050"
+        },
+        {
+          "path": "/how-upvc-awning-windows-meet-the-2026-nsw-energy-efficiency-standards",
+          "newRecordId": "SCHEMA-UWE-051"
+        },
+        {
+          "path": "/why-canberra-winters-are-hard-on-single-glazed-windows",
+          "newRecordId": "SCHEMA-UWE-052"
+        },
+        {
+          "path": "/what-is-low-e-glass",
+          "newRecordId": "SCHEMA-UWE-053"
+        },
+        {
+          "path": "/what-causes-condensation-on-windows-and-what-it-is-telling-you",
+          "newRecordId": "SCHEMA-UWE-054"
+        },
+        {
+          "path": "/are-double-glazed-upvc-sliding-windows-worth-the-extra-cost",
+          "newRecordId": "SCHEMA-UWE-055"
+        },
+        {
+          "path": "/when-should-you-replace-bifold-glass-doors",
+          "newRecordId": "SCHEMA-UWE-056"
+        },
+        {
+          "path": "/which-modern-awning-windows-offer-the-best-insulation",
+          "newRecordId": "SCHEMA-UWE-057"
+        },
+        {
+          "path": "/are-upvc-sliding-glass-doors-safe-for-families-with-kids",
+          "newRecordId": "SCHEMA-UWE-058"
+        },
+        {
+          "path": "/how-upvc-lift-and-slide-doors-improve-ventilation-in-your-home",
+          "newRecordId": "SCHEMA-UWE-059"
+        },
+        {
+          "path": "/what-should-you-know-about-upvc-sliding-window-installation-costs",
+          "newRecordId": "SCHEMA-UWE-060"
+        },
+        {
+          "path": "/how-do-glazed-glass-doors-improve-comfort-and-efficiency",
+          "newRecordId": "SCHEMA-UWE-061"
+        },
+        {
+          "path": "/is-upvc-windows-installation-the-best-upgrade-for-old-frames",
+          "newRecordId": "SCHEMA-UWE-062"
+        },
+        {
+          "path": "/what-should-you-know-before-fitting-a-sliding-door",
+          "newRecordId": "SCHEMA-UWE-063"
+        },
+        {
+          "path": "/are-sliding-doors-still-the-most-cost-effective-indoor-outdoor-solution-in-2026",
+          "newRecordId": "SCHEMA-UWE-064"
+        },
+        {
+          "path": "/space-saving-renovations-when-are-bi-fold-doors-smarter-than-sliding-or-french-doors",
+          "newRecordId": "SCHEMA-UWE-065"
+        },
+        {
+          "path": "/aluminium-timber-or-upvc-bi-fold-door-durability-and-upkeep-in-nsw-conditions",
+          "newRecordId": "SCHEMA-UWE-066"
+        },
+        {
+          "path": "/are-awning-windows-the-right-choice-for-nsw-homes",
+          "newRecordId": "SCHEMA-UWE-067"
+        },
+        {
+          "path": "/upvc-sliding-doors-nsw-conditions-2026",
+          "newRecordId": "SCHEMA-UWE-068"
+        },
+        {
+          "path": "/casement-vs-awning-windows-how-to-choose",
+          "newRecordId": "SCHEMA-UWE-069"
+        },
+        {
+          "path": "/are-upvc-french-doors-secure-safety-features-explained",
+          "newRecordId": "SCHEMA-UWE-070"
+        },
+        {
+          "path": "/double-glazed-balcony-doors-what-to-know",
+          "newRecordId": "SCHEMA-UWE-071"
+        },
+        {
+          "path": "/how-to-read-a-window-energy-rating-label",
+          "newRecordId": "SCHEMA-UWE-072"
+        },
+        {
+          "path": "/is-upvc-just-plastic-a-straight-answer",
+          "newRecordId": "SCHEMA-UWE-073"
+        },
+        {
+          "path": "/modern-upvc-window-styles-for-nsw-homes",
+          "newRecordId": "SCHEMA-UWE-074"
+        },
+        {
+          "path": "/why-a-window-will-not-close-properly",
+          "newRecordId": "SCHEMA-UWE-075"
+        },
+        {
+          "path": "/how-to-stop-condensation-on-windows-in-winter-across-nsw",
+          "newRecordId": "SCHEMA-UWE-076"
+        },
+        {
+          "path": "/can-you-double-glaze-existing-windows",
+          "newRecordId": "SCHEMA-UWE-077"
+        },
+        {
+          "path": "/how-to-clean-double-glazed-windows",
+          "newRecordId": "SCHEMA-UWE-078"
+        },
+        {
+          "path": "/",
+          "newRecordId": "SCHEMA-UWE-079"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-blue-mountains",
+          "newRecordId": "SCHEMA-UWE-080"
+        },
+        {
+          "path": "/double-glazed-windows-and-doors",
+          "newRecordId": "SCHEMA-UWE-081"
+        },
+        {
+          "path": "/services",
+          "newRecordId": "SCHEMA-UWE-082"
+        },
+        {
+          "path": "/upvc-bifold-doors",
+          "newRecordId": "SCHEMA-UWE-083"
+        },
+        {
+          "path": "/upvc-sliding-doors",
+          "newRecordId": "SCHEMA-UWE-084"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-camden",
+          "newRecordId": "SCHEMA-UWE-085"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-sutherland-shire",
+          "newRecordId": "SCHEMA-UWE-086"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-newcastle",
+          "newRecordId": "SCHEMA-UWE-087"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-orange",
+          "newRecordId": "SCHEMA-UWE-088"
+        },
+        {
+          "path": "/nsw/upvc-windows-and-doors-bathurst",
+          "newRecordId": "SCHEMA-UWE-089"
+        },
+        {
+          "path": "/what-affects-upvc-window-costs-in-nsw",
+          "newRecordId": "SCHEMA-UWE-090"
+        },
+        {
+          "path": "/are-double-glazed-windows-worth-it",
+          "newRecordId": "SCHEMA-UWE-091"
+        },
+        {
+          "path": "/aluminium-vs-upvc-window-frames-in-nsw-energy-performance-maintenance-and-longevity-compared",
+          "newRecordId": "SCHEMA-UWE-092"
+        },
+        {
+          "path": "/can-you-customise-upvc-french-style-windows",
+          "newRecordId": "SCHEMA-UWE-093"
+        },
+        {
+          "path": "/when-should-you-replace-old-windows-with-upvc-tilt-and-turn-windows",
+          "newRecordId": "SCHEMA-UWE-094"
+        },
+        {
+          "path": "/what-are-the-advantages-of-upvc-windows-and-doors",
+          "newRecordId": "SCHEMA-UWE-095"
+        },
+        {
+          "path": "/tilt-and-turn-vs-standard-windows-ventilation-security-and-comfort",
+          "newRecordId": "SCHEMA-UWE-096"
+        },
+        {
+          "path": "/upvc-window-frames-guide",
+          "newRecordId": "SCHEMA-UWE-097"
+        }
+      ]
+    },
+    {
       "batchId": "csg-mx1ff7q0-sbu1",
       "at": "2026-11-29T05:56:37.464Z",
       "count": 97,
