@@ -1,0 +1,100 @@
+{
+  "pg-2": {
+    "pageId": "pg-2",
+    "path": "/",
+    "score": 66,
+    "summary": "The home page is strong on structure, schema and problem-led content, but the title carries a money-page keyword, there is no real data table, and the meta carries a 'Free measure and quote' claim and a few other items that need client verification.",
+    "suggestedTitle": "uPVC Windows & Doors Sydney & NSW | Wetherill Park Factory",
+    "suggestedMeta": "European-engineered uPVC windows and doors made in Wetherill Park. Acoustic, thermal and BAL-40 bushfire options, installed by our own team across NSW and ACT.",
+    "schemaRecommendation": "Keep HomeAndConstructionBusiness/Organization, WebSite and BreadcrumbList, and add sameAs to real profiles. Confirm the FAQPage JSON-LD mirrors the visible FAQ text verbatim. Add aggregateRating only if it matches real GBP reviews. Do not publish openingHours or an address unless confirmed.",
+    "findings": [
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The meta description, H3 'Free measure and quote', the CTA and the 'FREE Fibreglass Mesh Flyscreens on 10+ Windows' H2 all make free offers, and 'Rated Excellent on Google', '10 year frame warranty' and 'BAL-40 approved system' are stated as fact.",
+        "fix": "Verify every free offer, the warranty term, the BAL-40 approval and the Google rating with the client against the fact register, and remove any that cannot be confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "Home H2s ('Double Glazed Windows and Doors', 'Noise Reduction Windows', 'Triple Glazed Windows', 'Bushfire BAL-40 Windows and Doors') repeat the primary terms of sibling money pages, and the body lists tilt and turn, lift and slide and French doors as H3s that echo their own pages.",
+        "fix": "Keep the home as a brand hub, reword these H2/H3s to be role-based and link to /double-glazed-windows-and-doors, /noise-reduction-windows, /triple-glazed-windows and /bushfire-windows-and-doors with their exact anchors without repeating their primary terms.",
+        "rule": "M12"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The current title carries 'uPVC Windows & Doors Sydney & NSW', which sits very close to /double-glazed-windows-and-doors ('Double Glazed Windows Sydney & NSW') and /services ('uPVC Windows and Doors Range'), and it runs about 62 characters.",
+        "fix": "Use a brand and hub title that does not carry a money-page term and stays at or under 60 characters, for example the suggested title.",
+        "rule": "M7"
+      },
+      {
+        "category": "content",
+        "severity": "high",
+        "issue": "hasTable is false: the home has a 'Head to Head: Standard Aluminium vs Our uPVC' H3, but it appears to be built as a graphic or div layout rather than a semantic table.",
+        "fix": "Rebuild the aluminium vs uPVC comparison as a real HTML table under a question-style heading, using only verifiable figures.",
+        "rule": "M14"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "Many headings are statements or labels ('What Happens Inside the Frame', 'Real Homes, Real Installs', 'Credentials, Testing and a 10 Year Frame Warranty'), so they do not map to the researched question universe, and 'Free measure and quote' appears as two H3s, which duplicates it.",
+        "fix": "Phrase key H2/H3s as the questions customers ask and merge the duplicate 'Free measure and quote' H3s into one.",
+        "rule": "M10"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The H1 'Engineered for Noise, Heat and Fire' is slogan-led, and the page does not define its core entity ('what is uPVC and who we are') in a plain 40-60 word answer near the top.",
+        "fix": "Add a direct two-sentence definition after the H1 stating who the business is, that it manufactures uPVC windows and doors in Wetherill Park, and where it installs.",
+        "rule": "M15"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "The selector blocks contain inline contextual links (noise reduction windows, acoustic doors, double glazed windows), but several H3s are standalone 'Explore' cards, and the strata/projects block and FAQ do not clearly link in prose to /strata-and-apartment-windows or /builders-and-developers.",
+        "fix": "Weave exact-match anchors in prose at the point each topic is discussed, link the projects block to /builders-and-developers, link strata to /strata-and-apartment-windows, and make sure no link sits inside a card anchor.",
+        "rule": "M11"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "The page references credentials and testing, but the extract shows no visible licence number, insurance, accreditation names or standards, and 'Real Homes, Real Installs' and the reviews need real provenance.",
+        "fix": "Show verified licence, accreditation, test report and warranty details with sources, and use only real GBP review quotes with names.",
+        "rule": "M16"
+      },
+      {
+        "category": "technical",
+        "severity": "medium",
+        "issue": "With 69 images, the 'Before/After' slider and the showroom hover previews, layout shift and lazy-loading are a risk, and the images must all ship under lowercase hyphenated /uploads/ names.",
+        "fix": "Confirm every image has width and height, below-the-fold images lazy-load, and filenames are lowercase hyphenated /uploads/ paths.",
+        "rule": "M17"
+      },
+      {
+        "category": "honesty",
+        "severity": "medium",
+        "issue": "'Own installers, no subcontractors', 'Made in Wetherill Park' and coverage 'across Sydney, regional NSW and Canberra' are service-area and capability claims that may be unverified.",
+        "fix": "Verify these against the client's fact register and ensure no street address is shown for a service-area business.",
+        "rule": "M21"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "The schema set (HomeAndConstructionBusiness, WebSite, WebPage, BreadcrumbList, FAQPage) is broadly appropriate, but a home page rarely needs breadcrumb depth and the FAQPage must match the visible FAQ exactly.",
+        "fix": "Regenerate the FAQPage from the visible FAQ text, drop or simplify the BreadcrumbList to the home item, and add Organization with sameAs and logo.",
+        "rule": "M24"
+      },
+      {
+        "category": "style",
+        "severity": "low",
+        "issue": "The sampled copy and title use hyphens and bullets appropriately, but no check was made of the full 3,199 words, the schema or the alt text for em or en dashes.",
+        "fix": "Run a site-wide search for em and en dashes across copy, meta, alt text and schema and replace them with hyphens or commas.",
+        "rule": "M26"
+      }
+    ],
+    "auditedAt": "2026-12-02T00:06:15.205Z",
+    "auditedBy": "sebastian",
+    "model": "claude-sonnet-5-5"
+  }
+}
