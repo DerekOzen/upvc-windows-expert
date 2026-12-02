@@ -96,5 +96,103 @@
     "auditedAt": "2026-12-02T00:06:15.205Z",
     "auditedBy": "sebastian",
     "model": "claude-sonnet-5-5"
+  },
+  "pg-70": {
+    "pageId": "pg-70",
+    "path": "/nsw/upvc-windows-and-doors-camden",
+    "score": 68,
+    "summary": "A reasonably strong, locally specific Camden page with a table, schema and a defined structure, but it has a duplicate closing CTA H3, a possible cannibalisation overlap with the new-homes page, several claims to verify with the client, and unconfirmed answer-first and internal-link patterns.",
+    "suggestedTitle": "uPVC Windows Camden NSW | New Builds & Rebuilds",
+    "suggestedMeta": "Double glazed uPVC windows and doors for Camden new builds, knockdown rebuilds and renovations. Priced from your window schedule, made in Wetherill Park.",
+    "schemaRecommendation": "Keep Service, BreadcrumbList and FAQPage, and add a real areaServed (Camden Council, Narellan, Oran Park, Gregory Hills, Leppington) to the Service schema. Confirm the FAQPage mirrors the visible FAQs verbatim. Do not claim a street address or opening hours in HomeAndConstructionBusiness unless the client confirms them.",
+    "findings": [
+      {
+        "category": "cannibalization",
+        "severity": "high",
+        "issue": "The page targets new builds, knockdown rebuilds and BASIX glazing, which overlaps with the sibling /upvc-windows-and-doors-for-new-homes (New Home Windows & Doors NSW) and /choosing-windows-and-doors-for-a-new-build-in-nsw, and the body links to the new homes page as a 'new home windows and doors for Camden homes' anchor.",
+        "fix": "Keep this page's primary term as 'uPVC windows Camden' with local facts, and move generic BASIX and new-build explanation to the new-homes page, linking there rather than duplicating its topic.",
+        "rule": "M12"
+      },
+      {
+        "category": "honesty",
+        "severity": "high",
+        "issue": "The page makes several claims that may be unverified: 'free 100 km zone', 'free measure and quote', 'free delivery and travel on qualifying orders', 'free fibreglass mesh flyscreens on orders of 10+ windows' and 'from a factory a short drive up the road'.",
+        "fix": "Verify every free offer, the 100 km travel zone, the flyscreen offer and the factory proximity with the client against the Fact Register before publishing, and reword any that are not confirmed.",
+        "rule": "M21"
+      },
+      {
+        "category": "headings",
+        "severity": "medium",
+        "issue": "The page ends with 'Building or rebuilding in Camden?' followed by two near-identical H3s, 'Book your free measure and quote' and 'Free measure and quote', so the CTA headings are redundant and add no research value.",
+        "fix": "Remove one H3, or turn the CTA into a styled non-heading block, and use a distinct, researched heading such as the 'Camden project costs' question.",
+        "rule": "M10"
+      },
+      {
+        "category": "title",
+        "severity": "medium",
+        "issue": "The current title 'uPVC Windows Camden | New Build & Renovation Double Glazing' is about 65 characters and is likely to truncate. It also follows the same 'uPVC Windows {Place} | ...' formula as the Bathurst, Hornsby, Orange and Hawkesbury siblings.",
+        "fix": "Shorten it to 60 characters or fewer and lead with a Camden-specific angle, for example 'uPVC Windows Camden NSW | New Builds & Rebuilds'.",
+        "rule": "M7"
+      },
+      {
+        "category": "meta",
+        "severity": "medium",
+        "issue": "The meta ends with 'close to Wetherill Park', which is vague and gives no reason to click, and it runs to about 165 characters.",
+        "fix": "Trim it to 160 characters or fewer and lead with the offer: priced from the window schedule, BASIX-aware, made in Wetherill Park.",
+        "rule": "M7/M8"
+      },
+      {
+        "category": "links",
+        "severity": "medium",
+        "issue": "Some internal links look like they sit in CTA or tile areas rather than in prose, for example the 'See all our uPVC windows and doors across NSW' and 'Southern Highlands' links in the coverage section, and the style tiles ('Tilt and Turn', 'Awning', 'Sliding Doors', 'Bifold Doors', 'Front Doors', 'Lift and Slide') carry only 'To your schedule' with no visible prose links to the matching service pages.",
+        "fix": "Weave exact-match anchors such as 'uPVC tilt and turn windows' and 'uPVC sliding doors' into body sentences, and make sure the style tiles are not wrapped in a nested link.",
+        "rule": "M9/M11"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "Sections open with short fragments rather than direct 40-60 word answers (for example 'Camden at a glance' is a bullet list), and the page does not define its core service in one early sentence.",
+        "fix": "Open each H2 and FAQ with a self-contained answer of about 40-60 words, and add a one-sentence definition of Camden uPVC windows near the top.",
+        "rule": "M15"
+      },
+      {
+        "category": "content",
+        "severity": "medium",
+        "issue": "The page is 1,546 words and the suburb section gives one-line descriptors such as 'Historic town centre, older homes and rebuilds' without real local specifics, which risks reading as a location template.",
+        "fix": "Add verifiable Camden specifics (real project examples, council or heritage considerations, actual conditions) and keep the heading wording distinct from the other location pages.",
+        "rule": "M18"
+      },
+      {
+        "category": "eeat",
+        "severity": "medium",
+        "issue": "No visible licence number, accreditation, insurance or warranty details are mentioned in the excerpt, and 'Recent Projects by Our Team' shows no named jobs or suburbs.",
+        "fix": "Add the real builder licence number, the Deceuninck and Roto partnership proof if verified, and named Camden-area project captions with real photos.",
+        "rule": "M16"
+      },
+      {
+        "category": "honesty",
+        "severity": "low",
+        "issue": "The 'Recent Projects' block describes 'Real new build work by our own team', but the projects are not tied to Camden, so it may imply local proof that does not exist.",
+        "fix": "Confirm with the client that the projects are in the Camden area, or relabel the section to say so accurately.",
+        "rule": "M18/M21"
+      },
+      {
+        "category": "technical",
+        "severity": "low",
+        "issue": "The page carries 10 images and the excerpt does not confirm that width/height attributes, lazy-loading, unique /uploads file names or descriptive alt text are in place.",
+        "fix": "Check that every image has explicit dimensions, lazy-loading below the fold, a lowercase-hyphen /uploads file name and unique alt text.",
+        "rule": "M17/M3"
+      },
+      {
+        "category": "schema",
+        "severity": "low",
+        "issue": "HomeAndConstructionBusiness is used on a service-area location page, which risks asserting a physical address or hours that the client has not confirmed.",
+        "fix": "Use the confirmed LocalBusiness/Organization details only, with areaServed for Camden, and leave out any address or opening hours until the client verifies them.",
+        "rule": "M24/M21"
+      }
+    ],
+    "auditedAt": "2026-12-02T00:10:48.936Z",
+    "auditedBy": "sebastian",
+    "model": "claude-sonnet-5-5"
   }
 }
