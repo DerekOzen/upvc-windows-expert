@@ -1832,11 +1832,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T02:52:14.832Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T02:52:14.832Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T03:13:45.778Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/what-to-ask-a-window-supplier-before-you-2bc6db9f.jpg",
+    "featuredImageAlt": "Open-plan living area with black-framed raked gable windows and sliding doors opening to a timber deck"
   },
   {
     "id": "pg-104",
