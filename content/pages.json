@@ -1814,11 +1814,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T02:52:14.832Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T02:52:14.832Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T03:12:06.207Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/what-happens-on-window-installation-day-ba3ac7cf.jpg",
+    "featuredImageAlt": "Newly installed black-framed sliding doors and highlight windows with protective covering laid over the floor"
   },
   {
     "id": "pg-103",
