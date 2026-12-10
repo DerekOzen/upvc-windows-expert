@@ -1850,10 +1850,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T02:52:14.832Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T02:52:14.832Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T03:15:03.886Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/from-measure-to-installation-what-sets-t-5e709b08.jpg",
+    "featuredImageAlt": "New white uPVC casement windows with protective film still on, installed in a new build frame with scaffolding outside"
   }
 ]
