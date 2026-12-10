@@ -1796,11 +1796,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T02:52:14.832Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T02:52:14.832Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T03:09:56.612Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/how-long-do-upvc-frames-last-in-australi-e9dd6ef9.jpg",
+    "featuredImageAlt": "Black-framed gable windows and sliding doors on a sunny deck exposed to strong Australian sun"
   },
   {
     "id": "pg-102",
