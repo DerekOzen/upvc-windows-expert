@@ -1760,11 +1760,13 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T02:52:14.832Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T02:52:14.832Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T03:07:17.260Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/double-glazing-in-a-heritage-area-what-y-656f5c2c.jpg",
+    "featuredImageAlt": "White double-glazed bay window in an older home looking out to a front garden and sandstone retaining wall"
   },
   {
     "id": "pg-100",
