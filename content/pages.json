@@ -1869,10 +1869,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-10T03:26:11.061Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-10T03:26:11.061Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-10T03:27:32.262Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/black-upvc-gable-window-kitchen.webp",
+    "featuredImageAlt": "Kitchen and dining under a black uPVC gable window"
   }
 ]
