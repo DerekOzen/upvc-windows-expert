@@ -1858,5 +1858,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/from-measure-to-installation-what-sets-t-5e709b08.jpg",
     "featuredImageAlt": "New white uPVC casement windows with protective film still on, installed in a new build frame with scaffolding outside"
+  },
+  {
+    "id": "pg-105",
+    "path": "/blogs",
+    "type": "post",
+    "title": "Blog | uPVC Windows Expert",
+    "seoTitle": "Blog | uPVC Windows Expert",
+    "seoDescription": "Latest articles from uPVC Windows Expert on double glazing, acoustic and thermal glazing, bushfire ratings, frames and window replacement across NSW.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-10T03:26:11.061Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-10T03:26:11.061Z",
+    "updatedBy": "gabriel"
   }
 ]
