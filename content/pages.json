@@ -1887,10 +1887,10 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-18T03:48:30.148Z",
     "createdBy": "joshua",
-    "updatedAt": "2026-12-18T03:48:30.148Z",
+    "updatedAt": "2026-12-18T03:48:55.031Z",
     "updatedBy": "joshua"
   }
 ]
