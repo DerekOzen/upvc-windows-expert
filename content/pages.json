@@ -1876,5 +1876,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/black-upvc-gable-window-kitchen.webp",
     "featuredImageAlt": "Kitchen and dining under a black uPVC gable window"
+  },
+  {
+    "id": "pg-106",
+    "path": "/gallery",
+    "type": "page",
+    "title": "uPVC Windows and Doors Gallery | Real Installs Across NSW",
+    "seoTitle": "uPVC Windows and Doors Gallery | Real Installs Across NSW",
+    "seoDescription": "See real uPVC windows and doors made in Wetherill Park and fitted by our own team: heritage cottages, alfresco enclosures, new builds and renovations across NSW.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-18T03:48:30.148Z",
+    "createdBy": "joshua",
+    "updatedAt": "2026-12-18T03:48:30.148Z",
+    "updatedBy": "joshua"
   }
 ]
