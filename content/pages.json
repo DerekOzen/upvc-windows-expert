@@ -1893,5 +1893,21 @@
     "createdBy": "joshua",
     "updatedAt": "2026-12-18T04:09:50.363Z",
     "updatedBy": "joshua"
+  },
+  {
+    "id": "pg-107",
+    "path": "/triple-glazed-windows",
+    "type": "service",
+    "title": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
+    "seoTitle": "Triple Glazed Windows NSW | Triple Glazing in uPVC",
+    "seoDescription": "Triple glazing in made-to-measure uPVC windows and doors for cold NSW and Canberra homes, with honest advice on double vs triple. Book a free measure and quote.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-22T01:39:12.197Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-22T01:39:12.197Z",
+    "updatedBy": "gabriel"
   }
 ]
