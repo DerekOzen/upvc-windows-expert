@@ -1912,5 +1912,21 @@
     "updatedBy": "gabriel",
     "featuredImageAlt": "Triple glazing in made-to-measure uPVC windows and doors for cold NSW and Canberra homes, with honest advice on double vs triple. Book a free measure and quote.",
     "featuredImage": "/uploads/white-upvc-windows-dormer-loft.webp"
+  },
+  {
+    "id": "pg-108",
+    "path": "/window-frames",
+    "type": "service",
+    "title": "uPVC Window Frames NSW | Multi Chamber, Made to Measure",
+    "seoTitle": "uPVC Window Frames NSW | Multi Chamber, Made to Measure",
+    "seoDescription": "uPVC window frames built on European multi chamber profiles: steel reinforced, thermally efficient and low maintenance. Supplied and installed across NSW.",
+    "layout": "mockup",
+    "headerPartId": "header-2",
+    "footerPartId": "footer-2",
+    "status": "draft",
+    "createdAt": "2026-12-22T01:58:00.827Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-22T01:58:00.827Z",
+    "updatedBy": "gabriel"
   }
 ]
