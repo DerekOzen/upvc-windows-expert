@@ -1959,10 +1959,11 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-22T02:16:56.549Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-22T02:16:56.549Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-22T02:20:47.981Z",
+    "updatedBy": "gabriel",
+    "isHome": false
   }
 ]
