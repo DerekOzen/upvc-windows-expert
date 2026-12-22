@@ -1744,14 +1744,15 @@
     "layout": "mockup",
     "headerPartId": "header-3",
     "footerPartId": "footer-2",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-11-29T08:08:01.740Z",
     "createdBy": "derek",
-    "updatedAt": "2026-12-18T04:09:50.363Z",
-    "updatedBy": "joshua",
+    "updatedAt": "2026-12-22T02:16:22.642Z",
+    "updatedBy": "gabriel",
     "category": "Services",
     "featuredImage": "/uploads/white-upvc-window-red-brick-home.webp",
-    "featuredImageAlt": "White uPVC window in a red brick home"
+    "featuredImageAlt": "White uPVC window in a red brick home",
+    "isHome": false
   },
   {
     "id": "pg-99",
