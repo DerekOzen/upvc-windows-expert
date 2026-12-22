@@ -1904,10 +1904,12 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-22T01:39:12.197Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-22T01:39:12.197Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-22T01:40:07.617Z",
+    "updatedBy": "gabriel",
+    "featuredImageAlt": "Triple glazing in made-to-measure uPVC windows and doors for cold NSW and Canberra homes, with honest advice on double vs triple. Book a free measure and quote.",
+    "featuredImage": "/uploads/white-upvc-windows-dormer-loft.webp"
   }
 ]
