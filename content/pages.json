@@ -1923,10 +1923,11 @@
     "layout": "mockup",
     "headerPartId": "header-2",
     "footerPartId": "footer-2",
-    "status": "draft",
+    "status": "deleted",
     "createdAt": "2026-12-22T01:58:00.827Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-22T01:58:00.827Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-22T01:59:27.056Z",
+    "updatedBy": "gabriel",
+    "isHome": false
   }
 ]
